@@ -7,12 +7,6 @@ This project demonstrates the end-to-end design and deployment of a scalable, se
 * **Application Tier:** Processes core application logic inside isolated private subnets.
 * **Database Tier:** Stores and manages relational application data securely using Amazon RDS MySQL.
 
----
-
-## 🏗️ Architecture Diagram
-> 💡 **Tip:** Upload your architecture diagram image (`Figure 1` from your PDF) into your repository (e.g., inside an `images/` folder) and update the link below so it displays right here!
-
-![AWS 3-Tier Reference Architecture](images/architecture-diagram.png)
 
 ---
 
